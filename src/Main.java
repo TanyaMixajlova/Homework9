@@ -63,19 +63,17 @@ public class Main {
         System.out.println("конечный " + Arrays.toString(outputArray4));
 //задача 5
         int[] inputArray5 = {25000, 15000, -500, 0, 2000};
-        int[] outputArray5 = new int[5];
+        int[] outputArray5 = new int[1];
         int quantity = 0;
         int index3 = 0;
         for (int balance : inputArray5) {
-            outputArray5[index3] = balance;
-            index3++;
             if (balance > 0) {
                 quantity++;
             }
+            outputArray5[index3] = quantity;
         }
         System.out.println("Исходный массив" + Arrays.toString(inputArray5));
-        System.out.println("Количество рентабельных месяцев " + quantity);
-        System.out.println("конечный " + Arrays.toString(outputArray5));
+        System.out.println("Количество рентабельных месяцев  " + Arrays.toString(outputArray5));
     }
 }
 
